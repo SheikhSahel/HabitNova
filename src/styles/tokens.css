@@ -1,0 +1,29 @@
+:root {
+  --color-brand-50: #ecfeff;
+  --color-brand-100: #cffafe;
+  --color-brand-200: #a5f3fc;
+  --color-brand-300: #67e8f9;
+  --color-brand-400: #22d3ee;
+  --color-brand-500: #06b6d4;
+  --color-brand-600: #0891b2;
+  --color-brand-700: #0e7490;
+  --color-ink-900: #0f172a;
+  --color-ink-700: #334155;
+  --color-ink-500: #64748b;
+  --color-paper-50: #f8fafc;
+  --color-paper-100: #eef2f7;
+  --radius-pill: 999px;
+  --radius-card: 20px;
+  --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --motion-fast: 150ms;
+  --motion-base: 220ms;
+  --motion-slow: 360ms;
+}
+
+.dark {
+  --color-paper-50: #0b1120;
+  --color-paper-100: #111827;
+  --color-ink-900: #f8fafc;
+  --color-ink-700: #e2e8f0;
+  --color-ink-500: #cbd5f5;
+}

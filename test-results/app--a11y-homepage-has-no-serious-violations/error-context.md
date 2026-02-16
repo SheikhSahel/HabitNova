@@ -1,0 +1,80 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - navigation "Main navigation" [ref=e5]:
+    - generic [ref=e6]:
+      - paragraph [ref=e7]: Smart Habit Tracker
+      - paragraph [ref=e8]: Productivity OS
+    - navigation [ref=e9]:
+      - link "Dashboard" [ref=e10] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e11]
+        - text: Dashboard
+      - link "Analytics" [ref=e16] [cursor=pointer]:
+        - /url: /analytics
+        - img [ref=e17]
+        - text: Analytics
+      - link "Achievements" [ref=e19] [cursor=pointer]:
+        - /url: /achievements
+        - img [ref=e20]
+        - text: Achievements
+      - link "Leaderboard" [ref=e26] [cursor=pointer]:
+        - /url: /leaderboard
+        - img [ref=e27]
+        - text: Leaderboard
+      - link "Challenges" [ref=e33] [cursor=pointer]:
+        - /url: /challenges
+        - img [ref=e34]
+        - text: Challenges
+      - link "Results" [ref=e37] [cursor=pointer]:
+        - /url: /results
+        - img [ref=e38]
+        - text: Results
+      - link "Walkthrough" [ref=e40] [cursor=pointer]:
+        - /url: /walkthrough
+        - img [ref=e41]
+        - text: Walkthrough
+      - link "Integrations" [ref=e44] [cursor=pointer]:
+        - /url: /integrations
+        - img [ref=e45]
+        - text: Integrations
+    - generic [ref=e47]:
+      - generic [ref=e48]:
+        - paragraph [ref=e49]: Account
+        - paragraph [ref=e50]: Local mode enabled
+        - paragraph [ref=e51]: Connect Firebase to sync across devices.
+      - generic [ref=e52]:
+        - paragraph [ref=e53]: Theme
+        - button "Switch to dark mode" [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]: Dark mode
+          - img [ref=e56]
+  - region "Dashboard view" [ref=e58]:
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: Dashboard
+          - heading "Smart Habit Tracker" [level=1] [ref=e64]
+          - paragraph [ref=e65]: Build rituals that stick with daily momentum, streak badges, and a clean progress view.
+        - button "Add Habit" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - text: Add Habit
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - paragraph [ref=e70]: Total Habits
+          - paragraph [ref=e71]: "0"
+        - generic [ref=e72]:
+          - paragraph [ref=e73]: Completed Today
+          - paragraph [ref=e74]: "0"
+        - generic [ref=e75]:
+          - paragraph [ref=e76]: Longest Streak
+          - paragraph [ref=e77]: "0"
+      - generic [ref=e78]:
+        - generic [ref=e80]:
+          - heading "Your habits" [level=2] [ref=e81]
+          - paragraph [ref=e82]: Track daily progress and keep momentum with streaks.
+        - generic [ref=e83]:
+          - paragraph [ref=e84]: No habits yet
+          - paragraph [ref=e85]: Add your first habit to start building a streak.
+          - button "Create Habit" [ref=e86] [cursor=pointer]
+```
